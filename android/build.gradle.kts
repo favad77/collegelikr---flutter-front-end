@@ -1,0 +1,37 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+val newBuildDir: Directory =
+    rootProject.layout.buildDirectory
+        .dir("../../build")
+        .get()
+rootProject.layout.buildDirectory.value(newBuildDir)
+
+subprojects {
+    val newSubprojectBuildDir: Directory = newBuildDir.dir(project.name)
+    project.layout.buildDirectory.value(newSubprojectBuildDir)
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+// file_picker 8.x hardcodes compileSdk 34, which fails the AAR metadata check
+// against flutter_plugin_android_lifecycle (requires compileSdk >= 36). Force it to
+// 36 after the plugin's own build script has finished evaluating, rather than
+// upgrading file_picker (11.x needs built-in Kotlin, which other plugins like
+// share_plus / package_info_plus / wakelock_plus still don't support under AGP 9).
+gradle.afterProject {
+    if (project.name == "file_picker") {
+        project.extensions.findByType(com.android.build.gradle.LibraryExtension::class.java)?.apply {
+            compileSdk = 36
+        }
+    }
+}
+
+tasks.register<Delete>("clean") {
+    delete(rootProject.layout.buildDirectory)
+}

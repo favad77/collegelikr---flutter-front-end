@@ -1,0 +1,28 @@
+<svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="11" y="11" width="48" height="48" rx="4" fill="url(#paint0_linear_1473_8592)"/>
+<g opacity="0.6" filter="url(#filter0_d_1473_8592)">
+<rect x="11" y="11" width="48" height="48" rx="4" fill="url(#paint1_linear_1473_8592)" fill-opacity="0.2" shape-rendering="crispEdges"/>
+</g>
+<path d="M25 39V33L35 27.5L45 33L40.9457 35.2298M25 33L29.0543 35.2298M40.9457 35.2298C40.9334 35.1993 40.9189 35.1691 40.9025 35.139C40.3927 34.2067 37.9439 33.5 35 33.5C32.0561 33.5 29.6073 34.2067 29.0975 35.139C29.0811 35.1691 29.0666 35.1993 29.0543 35.2298C29.0185 35.3182 29 35.4084 29 35.5V40.5M29 40.5C29 41.6046 31.6863 42.5 35 42.5C38.3137 42.5 41 41.6046 41 40.5M29 40.5C29 39.3954 31.6863 38.5 35 38.5C38.3137 38.5 41 39.3954 41 40.5M41 40.5V35.5C41 35.4084 40.9815 35.3182 40.9457 35.2298" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<filter id="filter0_d_1473_8592" x="9" y="11" width="52" height="52" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0823529 0 0 0 0 0.196078 0 0 0 0 0.317647 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1473_8592"/>
+<feBlend mode="normal" in="BackgroundImageFix" in2="effect1_dropShadow_1473_8592" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1473_8592" x1="31.5794" y1="14.0883" x2="52.2563" y2="32.1666" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F8BA55"/>
+<stop offset="1" stop-color="#EF3E23"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1473_8592" x1="42.5697" y1="13.9723" x2="59.8364" y2="36.0088" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F8BA55"/>
+<stop offset="1" stop-color="#EF3E23"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,32 @@
+<svg width="70" height="71" viewBox="0 0 70 71" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="4" y="12.3352" width="48" height="48" rx="4" transform="rotate(-9.99998 4 12.3352)" fill="url(#paint0_linear_1473_8567)"/>
+<g opacity="0.8" filter="url(#filter0_d_1473_8567)">
+<rect x="19.5323" y="11.1973" width="48" height="48" rx="4" transform="rotate(10 19.5323 11.1973)" fill="url(#paint1_linear_1473_8567)" fill-opacity="0.8" shape-rendering="crispEdges"/>
+</g>
+<g clip-path="url(#clip0_1473_8567)">
+<path d="M28.4575 41.2027L29.4994 35.2939L40.3025 31.6139L49.1956 38.7668L44.8157 40.2588M29.4994 35.2939L33.1049 38.1939M44.8157 40.2588C44.8088 40.2266 44.7999 40.1943 44.7889 40.1618C44.4487 39.1552 42.1599 38.034 39.2607 37.5228C36.3614 37.0116 33.8272 37.2823 33.1632 38.1119C33.1418 38.1386 33.1223 38.166 33.1049 38.1939C33.0543 38.2747 33.0204 38.3603 33.0045 38.4505L32.1363 43.3745M32.1363 43.3745C31.9445 44.4623 34.4345 45.8106 37.6978 46.386C40.9612 46.9615 43.7622 46.5461 43.954 45.4583M32.1363 43.3745C32.3281 42.2867 35.129 41.8714 38.3924 42.4468C41.6558 43.0222 44.1458 44.3705 43.954 45.4583M43.954 45.4583L44.8222 40.5343C44.8381 40.444 44.8356 40.352 44.8157 40.2588" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_1473_8567" x="9.83032" y="11.8303" width="58.3396" height="58.3396" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0823529 0 0 0 0 0.196078 0 0 0 0 0.317647 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1473_8567"/>
+<feBlend mode="normal" in="BackgroundImageFix" in2="effect1_dropShadow_1473_8567" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1473_8567" x1="24.5794" y1="15.4235" x2="45.2563" y2="33.5018" gradientUnits="userSpaceOnUse">
+<stop offset="1" stop-color="#EF3E23"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1473_8567" x1="51.1021" y1="14.1696" x2="68.3688" y2="36.2061" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F8BA55"/>
+<stop offset="1" stop-color="#EF3E23"/>
+</linearGradient>
+<clipPath id="clip0_1473_8567">
+<rect width="24" height="24" fill="white" transform="translate(29.2662 25.0986) rotate(10)"/>
+</clipPath>
+</defs>
+</svg>
